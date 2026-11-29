@@ -7,16 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900136162-2026-10-29T19-00-00@zanies-sync
-DTSTAMP:20261030T000000Z
-DTSTART:20261030T000000Z
-DTEND:20261030T013000Z
-SUMMARY:Britton Emert (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900134197-2026-10-30T19-00-00@zanies-sync
 DTSTAMP:20261031T000000Z
 DTSTART:20261031T000000Z
@@ -525,8 +515,7 @@ DTEND:20261128T193000Z
 SUMMARY:Shrek Drag Brunch (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/shrek-drag-brunch-5/the-lab/\nEnd time is an estimate. Check door t
- imes on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1830136641-2026-11-28T18-30-00@zanies-sync
@@ -536,8 +525,7 @@ DTEND:20261129T020000Z
 SUMMARY:Zavior Phillips (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/zavior-phillips-2/the-lab/\nEnd time is an estimate. Check door tim
- es on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:2045264046-2026-11-28T20-45-00@zanies-sync
@@ -547,8 +535,7 @@ DTEND:20261129T041500Z
 SUMMARY:Zanies Comedy Allstars: Home For The Holidays (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/zanies-comedy-allstars-home-for-the-holidays-7/the-lab/\nEnd time i
- s an estimate. Check door times on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:2245136460-2026-11-28T22-45-00@zanies-sync
@@ -558,8 +545,7 @@ DTEND:20261129T061500Z
 SUMMARY:Dark & Dirty Showcase: Home For The Holidays (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/dark-dirty-showcase-home-for-the-holidays/the-lab/\nEnd time is an 
- estimate. Check door times on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1830136749-2026-11-29T18-30-00@zanies-sync
