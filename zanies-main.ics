@@ -7,26 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900135453-2026-10-30T19-00-00@zanies-sync
-DTSTAMP:20261031T000000Z
-DTSTART:20261031T000000Z
-DTEND:20261031T013000Z
-SUMMARY:Sheryl Underwood
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:2115138063-2026-10-30T21-15-00@zanies-sync
-DTSTAMP:20261031T021500Z
-DTSTART:20261031T021500Z
-DTEND:20261031T034500Z
-SUMMARY:Darren Fleet
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1600135454-2026-10-31T16-00-00@zanies-sync
 DTSTAMP:20261031T210000Z
 DTSTART:20261031T210000Z
@@ -434,8 +414,7 @@ DTEND:20261130T013000Z
 SUMMARY:Guy Torry
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/guy-torry-11/zanies/nashville-tennessee/\nEnd time is an estimate. C
- heck door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136452-2026-11-30T19-00-00@zanies-sync
@@ -1340,6 +1319,17 @@ DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:1900297375-2027-02-03T19-00-00@zanies-sync
+DTSTAMP:20270204T010000Z
+DTSTART:20270204T010000Z
+DTEND:20270204T023000Z
+SUMMARY:Cliff Cash
+LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
+ /show/cliff-cash-6/zanies/nashville-tennessee/\nEnd time is an estimate. C
+ heck door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:1900135539-2027-02-05T19-00-00@zanies-sync
 DTSTAMP:20270206T010000Z
 DTSTART:20270206T010000Z
@@ -2152,6 +2142,17 @@ LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  /show/alfred-robles-3/zanies/nashville-tennessee/\nEnd time is an estimate
  . Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1800297366-2027-04-18T18-00-00@zanies-sync
+DTSTAMP:20270418T230000Z
+DTSTART:20270418T230000Z
+DTEND:20270419T003000Z
+SUMMARY:Fiona Cauley
+LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
+ /show/fiona-cauley-4/zanies/nashville-tennessee/\nEnd time is an estimate.
+  Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:2115138165-2027-04-23T21-15-00@zanies-sync

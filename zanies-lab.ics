@@ -7,26 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900134197-2026-10-30T19-00-00@zanies-sync
-DTSTAMP:20261031T000000Z
-DTSTART:20261031T000000Z
-DTEND:20261031T013000Z
-SUMMARY:Mason James (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:2115136243-2026-10-30T21-15-00@zanies-sync
-DTSTAMP:20261031T021500Z
-DTSTART:20261031T021500Z
-DTEND:20261031T034500Z
-SUMMARY:Roast Battle League: Nashville (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1200137637-2026-10-31T12-00-00@zanies-sync
 DTSTAMP:20261031T170000Z
 DTSTART:20261031T170000Z
@@ -555,8 +535,7 @@ DTEND:20261130T020000Z
 SUMMARY:Hot Fudge Sundays (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/hot-fudge-sundays-18/the-lab/\nEnd time is an estimate. Check door 
- times on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136461-2026-11-30T19-00-00@zanies-sync
@@ -581,15 +560,15 @@ DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  oor times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
-UID:1900136807-2026-12-02T19-00-00@zanies-sync
+UID:1900297364-2026-12-02T19-00-00@zanies-sync
 DTSTAMP:20261203T010000Z
 DTSTART:20261203T010000Z
 DTEND:20261203T023000Z
-SUMMARY:Jessie “Jetski” Johnson (The Lab)
+SUMMARY:Zanies Comedy Allstars (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/jessie-jetski-johnson/the-lab/\nEnd time is an estimate. Check door
-  times on the Zanies site.
+ m/show/zanies-comedy-allstars-208/the-lab/\nEnd time is an estimate. Check
+  door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:2100214192-2026-12-02T21-00-00@zanies-sync
@@ -647,7 +626,18 @@ DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
   on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
-UID:1830136660-2026-12-05T18-30-00@zanies-sync
+UID:1600297362-2026-12-05T16-00-00@zanies-sync
+DTSTAMP:20261205T220000Z
+DTSTART:20261205T220000Z
+DTEND:20261205T233000Z
+SUMMARY:Shapel Lacey (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/shapel-lacey-8/the-lab/\nEnd time is an estimate. Check door times 
+ on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1600297362-2026-12-05T18-30-00@zanies-sync
 DTSTAMP:20261206T003000Z
 DTSTART:20261206T003000Z
 DTEND:20261206T020000Z
@@ -658,7 +648,7 @@ DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
-UID:1830136660-2026-12-05T20-45-00@zanies-sync
+UID:1600297362-2026-12-05T20-45-00@zanies-sync
 DTSTAMP:20261206T024500Z
 DTSTART:20261206T024500Z
 DTEND:20261206T041500Z
@@ -1901,6 +1891,17 @@ DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  or times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:1900297370-2027-03-11T19-00-00@zanies-sync
+DTSTAMP:20270312T010000Z
+DTSTART:20270312T010000Z
+DTEND:20270312T023000Z
+SUMMARY:DJ Demers (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/dj-demers/the-lab/\nEnd time is an estimate. Check door times on th
+ e Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:1900137951-2027-03-12T19-00-00@zanies-sync
 DTSTAMP:20270313T010000Z
 DTSTART:20270313T010000Z
@@ -2044,6 +2045,17 @@ DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  e. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:1900297377-2027-03-23T19-00-00@zanies-sync
+DTSTAMP:20270324T000000Z
+DTSTART:20270324T000000Z
+DTEND:20270324T013000Z
+SUMMARY:Show ‘N Tell with Kyler Finney (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/show-n-tell-with-kyler-finney-10/the-lab/\nEnd time is an estimate.
+  Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:1900264049-2027-03-24T19-00-00@zanies-sync
 DTSTAMP:20270325T000000Z
 DTSTART:20270325T000000Z
@@ -2152,6 +2164,17 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/langston-kerman-2/the-lab/\nEnd time is an estimate. Check door tim
  es on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900297368-2027-04-07T19-00-00@zanies-sync
+DTSTAMP:20270408T000000Z
+DTSTART:20270408T000000Z
+DTEND:20270408T013000Z
+SUMMARY:Funjelah With Anjelah Johnson-Reyes (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/funjelah-with-anjelah-johnson-reyes/the-lab/\nEnd time is an estima
+ te. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900138226-2027-04-12T19-00-00@zanies-sync
