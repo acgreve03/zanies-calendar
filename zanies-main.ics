@@ -7,46 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1600135454-2026-10-31T16-00-00@zanies-sync
-DTSTAMP:20261031T210000Z
-DTSTART:20261031T210000Z
-DTEND:20261031T223000Z
-SUMMARY:Sheryl Underwood
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1600135454-2026-10-31T19-00-00@zanies-sync
-DTSTAMP:20261101T000000Z
-DTSTART:20261101T000000Z
-DTEND:20261101T013000Z
-SUMMARY:Sheryl Underwood
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:2115138148-2026-10-31T21-15-00@zanies-sync
-DTSTAMP:20261101T021500Z
-DTSTART:20261101T021500Z
-DTEND:20261101T034500Z
-SUMMARY:Zanies Comedy Allstars
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1600135456-2026-11-01T16-00-00@zanies-sync
-DTSTAMP:20261101T220000Z
-DTSTART:20261101T220000Z
-DTEND:20261101T233000Z
-SUMMARY:Sheryl Underwood
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900136449-2026-11-02T19-00-00@zanies-sync
 DTSTAMP:20261103T010000Z
 DTSTART:20261103T010000Z
@@ -424,8 +384,7 @@ DTEND:20261201T023000Z
 SUMMARY:New Material Monday
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/new-material-monday-203/zanies/nashville-tennessee/\nEnd time is an 
- estimate. Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900137623-2026-12-01T19-00-00@zanies-sync
@@ -435,8 +394,7 @@ DTEND:20261202T023000Z
 SUMMARY:Oddity Improv. Real Stories\, Improvised Live!
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/oddity-improv-real-stories-improvised-live-4/zanies/nashville-tennes
- see/\nEnd time is an estimate. Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900137756-2026-12-02T19-00-00@zanies-sync

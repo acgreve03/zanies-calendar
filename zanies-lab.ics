@@ -7,56 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1200137637-2026-10-31T12-00-00@zanies-sync
-DTSTAMP:20261031T170000Z
-DTSTART:20261031T170000Z
-DTEND:20261031T183000Z
-SUMMARY:Rocky Horror Drag Brunch (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1830134199-2026-10-31T18-30-00@zanies-sync
-DTSTAMP:20261031T233000Z
-DTSTART:20261031T233000Z
-DTEND:20261101T010000Z
-SUMMARY:Mason James (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:2045136245-2026-10-31T20-45-00@zanies-sync
-DTSTAMP:20261101T014500Z
-DTSTART:20261101T014500Z
-DTEND:20261101T031500Z
-SUMMARY:Hot Fudge Halloween (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:2245135840-2026-10-31T22-45-00@zanies-sync
-DTSTAMP:20261101T034500Z
-DTSTART:20261101T034500Z
-DTEND:20261101T051500Z
-SUMMARY:Dark & Dirty Showcase (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1200138266-2026-11-01T12-00-00@zanies-sync
-DTSTAMP:20261101T180000Z
-DTSTART:20261101T180000Z
-DTEND:20261101T193000Z
-SUMMARY:Closed for Private Event (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900136453-2026-11-02T19-00-00@zanies-sync
 DTSTAMP:20261103T010000Z
 DTSTART:20261103T010000Z
@@ -545,8 +495,7 @@ DTEND:20261201T023000Z
 SUMMARY:Nateland Live: Good\, Clean\, Funny (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/nateland-live-good-clean-funny-109/the-lab/\nEnd time is an estimat
- e. Check door times on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136805-2026-12-01T19-00-00@zanies-sync
@@ -556,19 +505,18 @@ DTEND:20261202T023000Z
 SUMMARY:Don’t Read The Comments (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/dont-read-the-comments-3/the-lab/\nEnd time is an estimate. Check d
- oor times on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
-UID:1900297364-2026-12-02T19-00-00@zanies-sync
+UID:1900297383-2026-12-02T19-00-00@zanies-sync
 DTSTAMP:20261203T010000Z
 DTSTART:20261203T010000Z
 DTEND:20261203T023000Z
-SUMMARY:Zanies Comedy Allstars (The Lab)
+SUMMARY:Nate Bargatze: New Material For Charity (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/zanies-comedy-allstars-208/the-lab/\nEnd time is an estimate. Check
-  door times on the Zanies site.
+ m/show/nate-bargatze-new-material-for-charity/the-lab/\nEnd time is an est
+ imate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:2100214192-2026-12-02T21-00-00@zanies-sync
