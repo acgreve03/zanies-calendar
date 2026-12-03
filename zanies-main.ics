@@ -7,16 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900136449-2026-11-02T19-00-00@zanies-sync
-DTSTAMP:20261103T010000Z
-DTSTART:20261103T010000Z
-DTEND:20261103T023000Z
-SUMMARY:New Material Monday
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900138009-2026-11-03T19-00-00@zanies-sync
 DTSTAMP:20261104T010000Z
 DTSTART:20261104T010000Z
@@ -404,8 +394,7 @@ DTEND:20261203T023000Z
 SUMMARY:Kev Adams
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/kev-adams/zanies/nashville-tennessee/\nEnd time is an estimate. Chec
- k door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136239-2026-12-03T19-00-00@zanies-sync
@@ -2199,6 +2188,17 @@ LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  /show/rocky-dale-davis-13/zanies/nashville-tennessee/\nEnd time is an esti
  mate. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1800297387-2027-05-02T18-00-00@zanies-sync
+DTSTAMP:20270502T230000Z
+DTSTART:20270502T230000Z
+DTEND:20270503T003000Z
+SUMMARY:Zachariah Porter: Life’s Not Fair
+LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
+ /show/zachariah-porter-lifes-not-fair/zanies/nashville-tennessee/\nEnd tim
+ e is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900135047-2027-05-06T19-00-00@zanies-sync
