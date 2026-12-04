@@ -7,16 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900138009-2026-11-03T19-00-00@zanies-sync
-DTSTAMP:20261104T010000Z
-DTSTART:20261104T010000Z
-DTEND:20261104T023000Z
-SUMMARY:Hear Me Out: A Comedy Dating Show
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900136784-2026-11-04T19-00-00@zanies-sync
 DTSTAMP:20261105T010000Z
 DTSTART:20261105T010000Z
@@ -404,8 +394,7 @@ DTEND:20261204T023000Z
 SUMMARY:Des Bishop: Grey Area Tour
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/des-bishop-grey-area-tour/zanies/nashville-tennessee/\nEnd time is a
- n estimate. Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136544-2026-12-04T19-00-00@zanies-sync
@@ -2025,10 +2014,10 @@ DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
-UID:1900138214-2027-04-13T19-00-00@zanies-sync
-DTSTAMP:20270414T000000Z
-DTSTART:20270414T000000Z
-DTEND:20270414T013000Z
+UID:1830138214-2027-04-13T18-30-00@zanies-sync
+DTSTAMP:20270413T233000Z
+DTSTART:20270413T233000Z
+DTEND:20270414T010000Z
 SUMMARY:Hugh Howser & Friends
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
@@ -2036,10 +2025,10 @@ DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  stimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
-UID:1900138210-2027-04-14T19-00-00@zanies-sync
-DTSTAMP:20270415T000000Z
-DTSTART:20270415T000000Z
-DTEND:20270415T013000Z
+UID:1830138210-2027-04-14T18-30-00@zanies-sync
+DTSTAMP:20270414T233000Z
+DTSTART:20270414T233000Z
+DTEND:20270415T010000Z
 SUMMARY:Ben Palmer
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com

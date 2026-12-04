@@ -7,16 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900136307-2026-11-03T19-00-00@zanies-sync
-DTSTAMP:20261104T010000Z
-DTSTART:20261104T010000Z
-DTEND:20261104T023000Z
-SUMMARY:Ben Palmer (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900136308-2026-11-04T19-00-00@zanies-sync
 DTSTAMP:20261105T010000Z
 DTSTART:20261105T010000Z
@@ -525,8 +515,7 @@ DTEND:20261204T023000Z
 SUMMARY:Leslie Liao (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/leslie-liao-2/the-lab/\nEnd time is an estimate. Check door times o
- n the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136657-2026-12-04T19-00-00@zanies-sync
@@ -881,15 +870,26 @@ DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  or times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
-UID:1830137378-2026-12-20T18-30-00@zanies-sync
-DTSTAMP:20261221T003000Z
-DTSTART:20261221T003000Z
-DTEND:20261221T020000Z
-SUMMARY:Hot Fudge Sundays (The Lab)
+UID:1600297478-2026-12-20T16-00-00@zanies-sync
+DTSTAMP:20261220T220000Z
+DTSTART:20261220T220000Z
+DTEND:20261220T233000Z
+SUMMARY:John Delony & Stephen Bargatze (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/hot-fudge-sundays-19/the-lab/\nEnd time is an estimate. Check door 
- times on the Zanies site.
+ m/show/john-delony-stephen-bargatze/the-lab/\nEnd time is an estimate. Che
+ ck door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1600297478-2026-12-20T19-00-00@zanies-sync
+DTSTAMP:20261221T010000Z
+DTSTART:20261221T010000Z
+DTEND:20261221T023000Z
+SUMMARY:John Delony & Stephen Bargatze (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/john-delony-stephen-bargatze-2/the-lab/\nEnd time is an estimate. C
+ heck door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136851-2026-12-21T19-00-00@zanies-sync
@@ -1376,6 +1376,17 @@ DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  or times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:1900297459-2027-01-28T19-00-00@zanies-sync
+DTSTAMP:20270129T010000Z
+DTSTART:20270129T010000Z
+DTEND:20270129T023000Z
+SUMMARY:Splou (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/splou/the-lab/\nEnd time is an estimate. Check door times on the Za
+ nies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:1900134566-2027-01-29T19-00-00@zanies-sync
 DTSTAMP:20270130T010000Z
 DTSTART:20270130T010000Z
@@ -1627,6 +1638,39 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/dark-dirty-showcase-157/the-lab/\nEnd time is an estimate. Check do
  or times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900297465-2027-02-21T19-00-00@zanies-sync
+DTSTAMP:20270222T010000Z
+DTSTART:20270222T010000Z
+DTEND:20270222T023000Z
+SUMMARY:Nateland Presents: The Showcase Season 6 (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/nateland-presents-the-showcase-season-6/the-lab/\nEnd time is an es
+ timate. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900297467-2027-02-22T19-00-00@zanies-sync
+DTSTAMP:20270223T010000Z
+DTSTART:20270223T010000Z
+DTEND:20270223T023000Z
+SUMMARY:Nateland Presents: The Showcase Season 6 (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/nateland-presents-the-showcase-season-6-2/the-lab/\nEnd time is an 
+ estimate. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900297469-2027-02-23T19-00-00@zanies-sync
+DTSTAMP:20270224T010000Z
+DTSTART:20270224T010000Z
+DTEND:20270224T023000Z
+SUMMARY:Nateland Presents: The Showcase Season 6 (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/nateland-presents-the-showcase-season-6-3/the-lab/\nEnd time is an 
+ estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900264048-2027-02-24T19-00-00@zanies-sync
@@ -2080,6 +2124,17 @@ DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  or times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:1830297457-2027-03-28T18-30-00@zanies-sync
+DTSTAMP:20270328T233000Z
+DTSTART:20270328T233000Z
+DTEND:20270329T010000Z
+SUMMARY:Chris Higgins (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/chris-higgins-2/the-lab/\nEnd time is an estimate. Check door times
+  on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:1900193059-2027-03-29T19-00-00@zanies-sync
 DTSTAMP:20270330T000000Z
 DTSTART:20270330T000000Z
@@ -2155,6 +2210,17 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/langston-kerman-2/the-lab/\nEnd time is an estimate. Check door tim
  es on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1800297831-2027-04-04T18-00-00@zanies-sync
+DTSTAMP:20270404T230000Z
+DTSTART:20270404T230000Z
+DTEND:20270405T003000Z
+SUMMARY:The Salty Mom Comedy Tour (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/the-salty-mom-comedy-tour/the-lab/\nEnd time is an estimate. Check 
+ door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900297368-2027-04-07T19-00-00@zanies-sync
