@@ -7,16 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900136784-2026-11-04T19-00-00@zanies-sync
-DTSTAMP:20261105T010000Z
-DTSTART:20261105T010000Z
-DTEND:20261105T023000Z
-SUMMARY:Andi Marie Tillman & Friends
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900134281-2026-11-05T19-00-00@zanies-sync
 DTSTAMP:20261106T010000Z
 DTSTART:20261106T010000Z
@@ -404,8 +394,7 @@ DTEND:20261205T023000Z
 SUMMARY:Felipe Esparza: Laughter Will Save Us
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/felipe-esparza-laughter-will-save-us/zanies/nashville-tennessee/\nEn
- d time is an estimate. Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:2115136874-2026-12-04T21-15-00@zanies-sync
@@ -415,8 +404,7 @@ DTEND:20261205T044500Z
 SUMMARY:Tony Rock
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/tony-rock/zanies/nashville-tennessee/\nEnd time is an estimate. Chec
- k door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136546-2026-12-05T19-00-00@zanies-sync
@@ -1066,17 +1054,6 @@ LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  /show/gareth-reynolds-4/zanies/nashville-tennessee/\nEnd time is an estima
  te. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1900172495-2027-01-20T19-00-00@zanies-sync
-DTSTAMP:20270121T010000Z
-DTSTART:20270121T010000Z
-DTEND:20270121T023000Z
-SUMMARY:Oddity Improv. Real Stories\, Improvised Live!
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/oddity-improv-real-stories-improvised-live-5/zanies/nashville-tennes
- see/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900291339-2027-01-21T19-00-00@zanies-sync

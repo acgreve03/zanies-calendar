@@ -7,26 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900136308-2026-11-04T19-00-00@zanies-sync
-DTSTAMP:20261105T010000Z
-DTSTART:20261105T010000Z
-DTEND:20261105T023000Z
-SUMMARY:Drink N’ Debate (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:2100138067-2026-11-04T21-00-00@zanies-sync
-DTSTAMP:20261105T030000Z
-DTSTART:20261105T030000Z
-DTEND:20261105T043000Z
-SUMMARY:Let Loose at The Lab (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900171810-2026-11-05T19-00-00@zanies-sync
 DTSTAMP:20261106T010000Z
 DTSTART:20261106T010000Z
@@ -525,8 +505,7 @@ DTEND:20261205T023000Z
 SUMMARY:Shapel Lacey (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/shapel-lacey-4/the-lab/\nEnd time is an estimate. Check door times 
- on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136657-2026-12-04T21-15-00@zanies-sync
@@ -536,8 +515,7 @@ DTEND:20261205T044500Z
 SUMMARY:Shapel Lacey (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/shapel-lacey-5/the-lab/\nEnd time is an estimate. Check door times 
- on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1200190816-2026-12-05T12-00-00@zanies-sync
@@ -1057,6 +1035,17 @@ DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  e. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:1900297944-2027-01-07T19-00-00@zanies-sync
+DTSTAMP:20270108T010000Z
+DTSTART:20270108T010000Z
+DTEND:20270108T023000Z
+SUMMARY:Kerryn Feehan (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/kerryn-feehan/the-lab/\nEnd time is an estimate. Check door times o
+ n the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:1900137747-2027-01-08T19-00-00@zanies-sync
 DTSTAMP:20270109T010000Z
 DTSTART:20270109T010000Z
@@ -1380,11 +1369,11 @@ UID:1900297459-2027-01-28T19-00-00@zanies-sync
 DTSTAMP:20270129T010000Z
 DTSTART:20270129T010000Z
 DTEND:20270129T023000Z
-SUMMARY:Splou (The Lab)
+SUMMARY:Splou * English/Spanish Speaking Show* (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/splou/the-lab/\nEnd time is an estimate. Check door times on the Za
- nies site.
+ m/show/splou-english-spanish-speaking-show/the-lab/\nEnd time is an estima
+ te. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900134566-2027-01-29T19-00-00@zanies-sync
