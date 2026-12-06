@@ -7,16 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900134281-2026-11-05T19-00-00@zanies-sync
-DTSTAMP:20261106T010000Z
-DTSTART:20261106T010000Z
-DTEND:20261106T023000Z
-SUMMARY:Randy Feltface: Gimmick!
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900134282-2026-11-06T19-00-00@zanies-sync
 DTSTAMP:20261107T010000Z
 DTSTART:20261107T010000Z
@@ -414,8 +404,7 @@ DTEND:20261206T023000Z
 SUMMARY:Felipe Esparza: Laughter Will Save Us
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/felipe-esparza-laughter-will-save-us-2/zanies/nashville-tennessee/\n
- End time is an estimate. Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:2115136876-2026-12-05T21-15-00@zanies-sync
@@ -425,8 +414,7 @@ DTEND:20261206T044500Z
 SUMMARY:Tony Rock
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/tony-rock-2/zanies/nashville-tennessee/\nEnd time is an estimate. Ch
- eck door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1800136877-2026-12-06T18-00-00@zanies-sync

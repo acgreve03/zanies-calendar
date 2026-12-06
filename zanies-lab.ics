@@ -7,16 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900171810-2026-11-05T19-00-00@zanies-sync
-DTSTAMP:20261106T010000Z
-DTSTART:20261106T010000Z
-DTEND:20261106T023000Z
-SUMMARY:Zanies Comedy Allstars (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900136340-2026-11-06T19-00-00@zanies-sync
 DTSTAMP:20261107T010000Z
 DTSTART:20261107T010000Z
@@ -525,8 +515,7 @@ DTEND:20261205T193000Z
 SUMMARY:Elf Drag Brunch (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/elf-drag-brunch/the-lab/\nEnd time is an estimate. Check door times
-  on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1600297362-2026-12-05T16-00-00@zanies-sync
@@ -536,8 +525,7 @@ DTEND:20261205T233000Z
 SUMMARY:Shapel Lacey (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/shapel-lacey-8/the-lab/\nEnd time is an estimate. Check door times 
- on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1600297362-2026-12-05T18-30-00@zanies-sync
@@ -547,8 +535,7 @@ DTEND:20261206T020000Z
 SUMMARY:Shapel Lacey (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/shapel-lacey-6/the-lab/\nEnd time is an estimate. Check door times 
- on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1600297362-2026-12-05T20-45-00@zanies-sync
@@ -558,8 +545,7 @@ DTEND:20261206T041500Z
 SUMMARY:Shapel Lacey (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/shapel-lacey-7/the-lab/\nEnd time is an estimate. Check door times 
- on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:2245136854-2026-12-05T22-45-00@zanies-sync
@@ -569,8 +555,7 @@ DTEND:20261206T061500Z
 SUMMARY:Dark & Dirty Showcase (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/dark-dirty-showcase-144/the-lab/\nEnd time is an estimate. Check do
- or times on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1400138060-2026-12-06T14-00-00@zanies-sync
