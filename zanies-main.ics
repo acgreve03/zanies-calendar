@@ -7,26 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900134284-2026-11-07T19-00-00@zanies-sync
-DTSTAMP:20261108T010000Z
-DTSTART:20261108T010000Z
-DTEND:20261108T023000Z
-SUMMARY:Randy Feltface: Gimmick!
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1900134284-2026-11-07T21-15-00@zanies-sync
-DTSTAMP:20261108T031500Z
-DTSTART:20261108T031500Z
-DTEND:20261108T044500Z
-SUMMARY:Randy Feltface: Gimmick!
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1800136373-2026-11-08T18-00-00@zanies-sync
 DTSTAMP:20261109T000000Z
 DTSTART:20261109T000000Z
@@ -414,8 +394,7 @@ DTEND:20261208T023000Z
 SUMMARY:New Material Monday
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/new-material-monday-204/zanies/nashville-tennessee/\nEnd time is an 
- estimate. Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900137723-2026-12-08T19-00-00@zanies-sync
@@ -1463,6 +1442,17 @@ DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  d time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:1900298584-2027-02-24T19-00-00@zanies-sync
+DTSTAMP:20270225T010000Z
+DTSTART:20270225T010000Z
+DTEND:20270225T023000Z
+SUMMARY:JJ Williamson
+LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
+ /show/jj-williamson-2/zanies/nashville-tennessee/\nEnd time is an estimate
+ . Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:1900172503-2027-02-25T19-00-00@zanies-sync
 DTSTAMP:20270226T010000Z
 DTSTART:20270226T010000Z
@@ -1914,6 +1904,17 @@ DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  . Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:1900298566-2027-04-05T19-00-00@zanies-sync
+DTSTAMP:20270406T000000Z
+DTSTART:20270406T000000Z
+DTEND:20270406T013000Z
+SUMMARY:New Material Monday
+LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
+ /show/new-material-monday-222/zanies/nashville-tennessee/\nEnd time is an 
+ estimate. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:1900138203-2027-04-08T19-00-00@zanies-sync
 DTSTAMP:20270409T000000Z
 DTSTART:20270409T000000Z
@@ -2024,6 +2025,17 @@ DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  ate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:1900298590-2027-04-16T19-00-00@zanies-sync
+DTSTAMP:20270417T000000Z
+DTSTART:20270417T000000Z
+DTEND:20270417T013000Z
+SUMMARY:Greg Warren
+LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
+ /show/greg-warren-13/zanies/nashville-tennessee/\nEnd time is an estimate.
+  Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:2115138216-2027-04-16T21-15-00@zanies-sync
 DTSTAMP:20270417T021500Z
 DTSTART:20270417T021500Z
@@ -2033,6 +2045,17 @@ LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  /show/alfred-robles-2/zanies/nashville-tennessee/\nEnd time is an estimate
  . Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900298592-2027-04-17T19-00-00@zanies-sync
+DTSTAMP:20270418T000000Z
+DTSTART:20270418T000000Z
+DTEND:20270418T013000Z
+SUMMARY:Greg Warren
+LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
+ /show/greg-warren-14/zanies/nashville-tennessee/\nEnd time is an estimate.
+  Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:2115138218-2027-04-17T21-15-00@zanies-sync
@@ -2055,6 +2078,17 @@ LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  /show/fiona-cauley-4/zanies/nashville-tennessee/\nEnd time is an estimate.
   Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900298567-2027-04-19T19-00-00@zanies-sync
+DTSTAMP:20270420T000000Z
+DTSTART:20270420T000000Z
+DTEND:20270420T013000Z
+SUMMARY:New Material Monday
+LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
+ /show/new-material-monday-223/zanies/nashville-tennessee/\nEnd time is an 
+ estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:2115138165-2027-04-23T21-15-00@zanies-sync
@@ -2099,6 +2133,17 @@ LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  /show/damon-darling-10/zanies/nashville-tennessee/\nEnd time is an estimat
  e. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900298568-2027-04-26T19-00-00@zanies-sync
+DTSTAMP:20270427T000000Z
+DTSTART:20270427T000000Z
+DTEND:20270427T013000Z
+SUMMARY:New Material Monday
+LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
+ /show/new-material-monday-224/zanies/nashville-tennessee/\nEnd time is an 
+ estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900135482-2027-04-30T19-00-00@zanies-sync

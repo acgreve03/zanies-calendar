@@ -7,56 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1600137486-2026-11-07T16-00-00@zanies-sync
-DTSTAMP:20261107T220000Z
-DTSTART:20261107T220000Z
-DTEND:20261107T233000Z
-SUMMARY:Flash Flood: If I Could Walk Tomorrow Benefit (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1830136342-2026-11-07T18-30-00@zanies-sync
-DTSTAMP:20261108T003000Z
-DTSTART:20261108T003000Z
-DTEND:20261108T020000Z
-SUMMARY:Gabriel Rutledge (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1830136342-2026-11-07T20-45-00@zanies-sync
-DTSTAMP:20261108T024500Z
-DTSTART:20261108T024500Z
-DTEND:20261108T041500Z
-SUMMARY:Gabriel Rutledge (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:2245136454-2026-11-07T22-45-00@zanies-sync
-DTSTAMP:20261108T044500Z
-DTSTART:20261108T044500Z
-DTEND:20261108T061500Z
-SUMMARY:Dark & Dirty Showcase (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1445137100-2026-11-08T14-45-00@zanies-sync
-DTSTAMP:20261108T204500Z
-DTSTART:20261108T204500Z
-DTEND:20261108T221500Z
-SUMMARY:Alexander Nezlobin: I’m ФАЙН (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1800171811-2026-11-08T18-00-00@zanies-sync
 DTSTAMP:20261109T000000Z
 DTSTART:20261109T000000Z
@@ -565,8 +515,7 @@ DTEND:20261208T023000Z
 SUMMARY:Nateland Live: Good\, Clean\, Funny (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/nateland-live-good-clean-funny-110/the-lab/\nEnd time is an estimat
- e. Check door times on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136947-2026-12-08T19-00-00@zanies-sync
@@ -2175,6 +2124,28 @@ DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  es on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:2045298578-2027-04-03T20-45-00@zanies-sync
+DTSTAMP:20270404T014500Z
+DTSTART:20270404T014500Z
+DTEND:20270404T031500Z
+SUMMARY:Zanies Comedy Allstars (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/zanies-comedy-allstars-209/the-lab/\nEnd time is an estimate. Check
+  door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:2245298579-2027-04-03T22-45-00@zanies-sync
+DTSTAMP:20270404T034500Z
+DTSTART:20270404T034500Z
+DTEND:20270404T051500Z
+SUMMARY:Dark & Dirty Showcase (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/dark-dirty-showcase-163/the-lab/\nEnd time is an estimate. Check do
+ or times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:1800297831-2027-04-04T18-00-00@zanies-sync
 DTSTAMP:20270404T230000Z
 DTSTART:20270404T230000Z
@@ -2184,6 +2155,17 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/the-salty-mom-comedy-tour/the-lab/\nEnd time is an estimate. Check 
  door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900298574-2027-04-05T19-00-00@zanies-sync
+DTSTAMP:20270406T000000Z
+DTSTART:20270406T000000Z
+DTEND:20270406T013000Z
+SUMMARY:Nateland Live: Good\, Clean\, Funny (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/nateland-live-good-clean-funny-127/the-lab/\nEnd time is an estimat
+ e. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900297368-2027-04-07T19-00-00@zanies-sync
@@ -2250,6 +2232,39 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/fall-follies-spring-sprollies-4/the-lab/\nEnd time is an estimate. 
  Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900298575-2027-04-19T19-00-00@zanies-sync
+DTSTAMP:20270420T000000Z
+DTSTART:20270420T000000Z
+DTEND:20270420T013000Z
+SUMMARY:Nateland Live: Good\, Clean\, Funny (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/nateland-live-good-clean-funny-128/the-lab/\nEnd time is an estimat
+ e. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:2245298580-2027-04-24T22-45-00@zanies-sync
+DTSTAMP:20270425T034500Z
+DTSTART:20270425T034500Z
+DTEND:20270425T051500Z
+SUMMARY:Dark & Dirty Showcase (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/dark-dirty-showcase-164/the-lab/\nEnd time is an estimate. Check do
+ or times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900298576-2027-04-26T19-00-00@zanies-sync
+DTSTAMP:20270427T000000Z
+DTSTART:20270427T000000Z
+DTEND:20270427T013000Z
+SUMMARY:Nateland Live: Good\, Clean\, Funny (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/nateland-live-good-clean-funny-129/the-lab/\nEnd time is an estimat
+ e. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900137912-2027-05-21T19-00-00@zanies-sync
