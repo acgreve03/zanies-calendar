@@ -7,26 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900134282-2026-11-06T19-00-00@zanies-sync
-DTSTAMP:20261107T010000Z
-DTSTART:20261107T010000Z
-DTEND:20261107T023000Z
-SUMMARY:Randy Feltface: Gimmick!
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1900134282-2026-11-06T21-15-00@zanies-sync
-DTSTAMP:20261107T031500Z
-DTSTART:20261107T031500Z
-DTEND:20261107T044500Z
-SUMMARY:Randy Feltface: Gimmick!
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900134284-2026-11-07T19-00-00@zanies-sync
 DTSTAMP:20261108T010000Z
 DTSTART:20261108T010000Z
@@ -424,8 +404,7 @@ DTEND:20261207T013000Z
 SUMMARY:Tony Rock
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/tony-rock-3/zanies/nashville-tennessee/\nEnd time is an estimate. Ch
- eck door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136845-2026-12-07T19-00-00@zanies-sync
@@ -1275,6 +1254,17 @@ DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  te. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:1930298519-2027-02-07T19-30-00@zanies-sync
+DTSTAMP:20270208T013000Z
+DTSTART:20270208T013000Z
+DTEND:20270208T030000Z
+SUMMARY:Rachel Scanlon
+LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
+ /show/rachel-scanlon-9/zanies/nashville-tennessee/\nEnd time is an estimat
+ e. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:1900138269-2027-02-08T19-00-00@zanies-sync
 DTSTAMP:20270209T010000Z
 DTSTART:20270209T010000Z
@@ -1790,6 +1780,17 @@ LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  /show/bassem-youssef-5/zanies/nashville-tennessee/\nEnd time is an estimat
  e. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1800298521-2027-03-21T18-00-00@zanies-sync
+DTSTAMP:20270321T230000Z
+DTSTART:20270321T230000Z
+DTEND:20270322T003000Z
+SUMMARY:Eric Eaton
+LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
+ /show/eric-eaton-3/zanies/nashville-tennessee/\nEnd time is an estimate. C
+ heck door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900193049-2027-03-22T19-00-00@zanies-sync

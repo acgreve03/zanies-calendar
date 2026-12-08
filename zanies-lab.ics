@@ -7,26 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900136340-2026-11-06T19-00-00@zanies-sync
-DTSTAMP:20261107T010000Z
-DTSTART:20261107T010000Z
-DTEND:20261107T023000Z
-SUMMARY:Gabriel Rutledge (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1900136340-2026-11-06T21-15-00@zanies-sync
-DTSTAMP:20261107T031500Z
-DTSTART:20261107T031500Z
-DTEND:20261107T044500Z
-SUMMARY:Gabriel Rutledge (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1600137486-2026-11-07T16-00-00@zanies-sync
 DTSTAMP:20261107T220000Z
 DTSTART:20261107T220000Z
@@ -565,8 +545,7 @@ DTEND:20261206T213000Z
 SUMMARY:DAD GOT BARS Live (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/dad-got-bars-live/the-lab/\nEnd time is an estimate. Check door tim
- es on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1830136909-2026-12-06T18-30-00@zanies-sync
@@ -576,8 +555,7 @@ DTEND:20261207T020000Z
 SUMMARY:Clint Coley (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/clint-coley/the-lab/\nEnd time is an estimate. Check door times on 
- the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136849-2026-12-07T19-00-00@zanies-sync
@@ -965,6 +943,17 @@ DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:1200298504-2027-01-02T12-00-00@zanies-sync
+DTSTAMP:20270102T180000Z
+DTSTART:20270102T180000Z
+DTEND:20270102T193000Z
+SUMMARY:Backstreet Boys vs. *NSYNC Drag Brunch (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/backstreet-boys-vs-nsync-drag-brunch-2/the-lab/\nEnd time is an est
+ imate. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:1830137484-2027-01-02T18-30-00@zanies-sync
 DTSTAMP:20270103T003000Z
 DTSTART:20270103T003000Z
@@ -1051,6 +1040,17 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/zanies-comedy-allstars-189/the-lab/\nEnd time is an estimate. Check
   door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1200298506-2027-01-09T12-00-00@zanies-sync
+DTSTAMP:20270109T180000Z
+DTSTART:20270109T180000Z
+DTEND:20270109T193000Z
+SUMMARY:Wicked vs. Wizard of Oz Drag Brunch (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/wicked-vs-wizard-of-oz-drag-brunch/the-lab/\nEnd time is an estimat
+ e. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1830137749-2027-01-09T18-30-00@zanies-sync
@@ -1163,6 +1163,17 @@ DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  s on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:1200298508-2027-01-16T12-00-00@zanies-sync
+DTSTAMP:20270116T180000Z
+DTSTART:20270116T180000Z
+DTEND:20270116T193000Z
+SUMMARY:Heated Rivalry Drag Brunch (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/heated-rivalry-drag-brunch-3/the-lab/\nEnd time is an estimate. Che
+ ck door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:1830136509-2027-01-16T18-30-00@zanies-sync
 DTSTAMP:20270117T003000Z
 DTSTART:20270117T003000Z
@@ -1273,6 +1284,17 @@ DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:1200298510-2027-01-23T12-00-00@zanies-sync
+DTSTAMP:20270123T180000Z
+DTSTART:20270123T180000Z
+DTEND:20270123T193000Z
+SUMMARY:Lady Gaga + Ariana Drag Brunch (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/lady-gaga-ariana-drag-brunch/the-lab/\nEnd time is an estimate. Che
+ ck door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:1830136349-2027-01-23T18-30-00@zanies-sync
 DTSTAMP:20270124T003000Z
 DTSTART:20270124T003000Z
@@ -1361,48 +1383,15 @@ DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  te. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
-UID:1900134566-2027-01-29T19-00-00@zanies-sync
-DTSTAMP:20270130T010000Z
-DTSTART:20270130T010000Z
-DTEND:20270130T023000Z
-SUMMARY:Rachel Scanlon (The Lab)
+UID:1200298512-2027-01-30T12-00-00@zanies-sync
+DTSTAMP:20270130T180000Z
+DTSTART:20270130T180000Z
+DTEND:20270130T193000Z
+SUMMARY:Hunger Games Drag Brunch (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/rachel-scanlon-5/the-lab/\nEnd time is an estimate. Check door time
- s on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1900134566-2027-01-29T21-15-00@zanies-sync
-DTSTAMP:20270130T031500Z
-DTSTART:20270130T031500Z
-DTEND:20270130T044500Z
-SUMMARY:Rachel Scanlon (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/rachel-scanlon-6/the-lab/\nEnd time is an estimate. Check door time
- s on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1830134569-2027-01-30T18-30-00@zanies-sync
-DTSTAMP:20270131T003000Z
-DTSTART:20270131T003000Z
-DTEND:20270131T020000Z
-SUMMARY:Rachel Scanlon (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/rachel-scanlon-7/the-lab/\nEnd time is an estimate. Check door time
- s on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1830134569-2027-01-30T20-45-00@zanies-sync
-DTSTAMP:20270131T024500Z
-DTSTART:20270131T024500Z
-DTEND:20270131T041500Z
-SUMMARY:Rachel Scanlon (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/rachel-scanlon-8/the-lab/\nEnd time is an estimate. Check door time
- s on the Zanies site.
+ m/show/hunger-games-drag-brunch/the-lab/\nEnd time is an estimate. Check d
+ oor times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:2245137650-2027-01-30T22-45-00@zanies-sync
