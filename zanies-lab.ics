@@ -7,16 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1800171811-2026-11-08T18-00-00@zanies-sync
-DTSTAMP:20261109T000000Z
-DTSTART:20261109T000000Z
-DTEND:20261109T013000Z
-SUMMARY:Zanies Comedy Allstars (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900136455-2026-11-09T19-00-00@zanies-sync
 DTSTAMP:20261110T010000Z
 DTSTART:20261110T010000Z
@@ -525,8 +515,7 @@ DTEND:20261209T023000Z
 SUMMARY:Comedy Ramble (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/comedy-ramble-23/the-lab/\nEnd time is an estimate. Check door time
- s on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136655-2026-12-09T19-00-00@zanies-sync
@@ -815,6 +804,28 @@ DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  e. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:1830298631-2026-12-26T18-30-00@zanies-sync
+DTSTAMP:20261227T003000Z
+DTSTART:20261227T003000Z
+DTEND:20261227T020000Z
+SUMMARY:Zanies Comedy Allstars (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/zanies-comedy-allstars-210/the-lab/\nEnd time is an estimate. Check
+  door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1830298631-2026-12-26T20-45-00@zanies-sync
+DTSTAMP:20261227T024500Z
+DTSTART:20261227T024500Z
+DTEND:20261227T041500Z
+SUMMARY:Zanies Comedy Allstars (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/zanies-comedy-allstars-211/the-lab/\nEnd time is an estimate. Check
+  door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:2245136865-2026-12-26T22-45-00@zanies-sync
 DTSTAMP:20261227T044500Z
 DTSTART:20261227T044500Z
@@ -824,6 +835,17 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/dark-dirty-showcase-147/the-lab/\nEnd time is an estimate. Check do
  or times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1830298634-2026-12-27T18-30-00@zanies-sync
+DTSTAMP:20261228T003000Z
+DTSTART:20261228T003000Z
+DTEND:20261228T020000Z
+SUMMARY:Zanies Comedy Allstars (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/zanies-comedy-allstars-212/the-lab/\nEnd time is an estimate. Check
+  door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136852-2026-12-28T19-00-00@zanies-sync
@@ -1442,6 +1464,17 @@ DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
   on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:1900298626-2027-02-10T19-00-00@zanies-sync
+DTSTAMP:20270211T010000Z
+DTSTART:20270211T010000Z
+DTEND:20270211T023000Z
+SUMMARY:John Crist (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/john-crist/the-lab/\nEnd time is an estimate. Check door times on t
+ he Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:2100214197-2027-02-10T21-00-00@zanies-sync
 DTSTAMP:20270211T030000Z
 DTSTART:20270211T030000Z
@@ -1495,6 +1528,17 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/comedy-clash-9/the-lab/\nEnd time is an estimate. Check door times 
  on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900298628-2027-02-17T19-00-00@zanies-sync
+DTSTAMP:20270218T010000Z
+DTSTART:20270218T010000Z
+DTEND:20270218T023000Z
+SUMMARY:John Crist (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/john-crist-2/the-lab/\nEnd time is an estimate. Check door times on
+  the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900135300-2027-02-19T19-00-00@zanies-sync

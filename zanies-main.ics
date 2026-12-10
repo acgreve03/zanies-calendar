@@ -7,16 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1800136373-2026-11-08T18-00-00@zanies-sync
-DTSTAMP:20261109T000000Z
-DTSTART:20261109T000000Z
-DTEND:20261109T013000Z
-SUMMARY:Jason Salmon
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900136742-2026-11-09T19-00-00@zanies-sync
 DTSTAMP:20261110T010000Z
 DTSTART:20261110T010000Z
@@ -404,8 +394,7 @@ DTEND:20261209T023000Z
 SUMMARY:Watch What Crappens: In The Mix Tour
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/watch-what-crappens-in-the-mix-tour/zanies/nashville-tennessee/\nEnd
-  time is an estimate. Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900137908-2026-12-09T19-00-00@zanies-sync
