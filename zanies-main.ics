@@ -7,16 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900136742-2026-11-09T19-00-00@zanies-sync
-DTSTAMP:20261110T010000Z
-DTSTART:20261110T010000Z
-DTEND:20261110T023000Z
-SUMMARY:Scuffed Realtor Live w/ Nick Rochefort & Alex Schultz
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900137454-2026-11-10T19-00-00@zanies-sync
 DTSTAMP:20261111T010000Z
 DTSTART:20261111T010000Z
@@ -404,8 +394,7 @@ DTEND:20261210T023000Z
 SUMMARY:Danae Hays
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/danae-hays-5/zanies/nashville-tennessee/\nEnd time is an estimate. C
- heck door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136736-2026-12-10T19-00-00@zanies-sync
@@ -1242,6 +1231,17 @@ LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  /show/new-material-monday-214/zanies/nashville-tennessee/\nEnd time is an 
  estimate. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900298644-2027-02-09T19-00-00@zanies-sync
+DTSTAMP:20270210T010000Z
+DTSTART:20270210T010000Z
+DTEND:20270210T023000Z
+SUMMARY:Drooling Pianos
+LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
+ /show/drooling-pianos/zanies/nashville-tennessee/\nEnd time is an estimate
+ . Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900137876-2027-02-10T19-00-00@zanies-sync
@@ -2386,5 +2386,27 @@ LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  /show/dustin-nickerson-12/zanies/nashville-tennessee/\nEnd time is an esti
  mate. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:2115298646-2027-06-18T21-15-00@zanies-sync
+DTSTAMP:20270619T021500Z
+DTSTART:20270619T021500Z
+DTEND:20270619T034500Z
+SUMMARY:Steph Tolev
+LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
+ /show/steph-tolev-3/zanies/nashville-tennessee/\nEnd time is an estimate. 
+ Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:2115298648-2027-06-19T21-15-00@zanies-sync
+DTSTAMP:20270620T021500Z
+DTSTART:20270620T021500Z
+DTEND:20270620T034500Z
+SUMMARY:Steph Tolev
+LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
+ /show/steph-tolev-4/zanies/nashville-tennessee/\nEnd time is an estimate. 
+ Check door times on the Zanies site.
 END:VEVENT
 END:VCALENDAR

@@ -7,16 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900136455-2026-11-09T19-00-00@zanies-sync
-DTSTAMP:20261110T010000Z
-DTSTART:20261110T010000Z
-DTEND:20261110T023000Z
-SUMMARY:Nateland Live: Good\, Clean\, Funny (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900136479-2026-11-10T19-00-00@zanies-sync
 DTSTAMP:20261111T010000Z
 DTSTART:20261111T010000Z
@@ -525,8 +515,7 @@ DTEND:20261210T023000Z
 SUMMARY:Maddi Mays (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/maddi-mays/the-lab/\nEnd time is an estimate. Check door times on t
- he Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136960-2026-12-10T19-00-00@zanies-sync
@@ -1468,11 +1457,11 @@ UID:1900298626-2027-02-10T19-00-00@zanies-sync
 DTSTAMP:20270211T010000Z
 DTSTART:20270211T010000Z
 DTEND:20270211T023000Z
-SUMMARY:John Crist (The Lab)
+SUMMARY:John Crist: Wednesday Night Small Group (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/john-crist/the-lab/\nEnd time is an estimate. Check door times on t
- he Zanies site.
+ m/show/john-crist-wednesday-night-small-group/the-lab/\nEnd time is an est
+ imate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:2100214197-2027-02-10T21-00-00@zanies-sync
@@ -1534,11 +1523,11 @@ UID:1900298628-2027-02-17T19-00-00@zanies-sync
 DTSTAMP:20270218T010000Z
 DTSTART:20270218T010000Z
 DTEND:20270218T023000Z
-SUMMARY:John Crist (The Lab)
+SUMMARY:John Crist: Wednesday Night Small Group (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/john-crist-2/the-lab/\nEnd time is an estimate. Check door times on
-  the Zanies site.
+ m/show/john-crist-wednesday-night-small-group-2/the-lab/\nEnd time is an e
+ stimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900135300-2027-02-19T19-00-00@zanies-sync
@@ -1913,6 +1902,17 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/nateland-live-good-clean-funny-124/the-lab/\nEnd time is an estimat
  e. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900298642-2027-03-18T19-00-00@zanies-sync
+DTSTAMP:20270319T000000Z
+DTSTART:20270319T000000Z
+DTEND:20270319T013000Z
+SUMMARY:Sam Froum (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/sam-froum/the-lab/\nEnd time is an estimate. Check door times on th
+ e Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900135529-2027-03-19T19-00-00@zanies-sync
