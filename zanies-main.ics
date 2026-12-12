@@ -7,16 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900137454-2026-11-10T19-00-00@zanies-sync
-DTSTAMP:20261111T010000Z
-DTSTART:20261111T010000Z
-DTEND:20261111T023000Z
-SUMMARY:Trish Suhr
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900135249-2026-11-11T19-00-00@zanies-sync
 DTSTAMP:20261112T010000Z
 DTSTART:20261112T010000Z
@@ -404,8 +394,7 @@ DTEND:20261211T023000Z
 SUMMARY:WellRED
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/wellred-21/zanies/nashville-tennessee/\nEnd time is an estimate. Che
- ck door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136738-2026-12-11T19-00-00@zanies-sync
@@ -511,7 +500,7 @@ UID:1900137772-2026-12-16T19-00-00@zanies-sync
 DTSTAMP:20261217T010000Z
 DTSTART:20261217T010000Z
 DTEND:20261217T023000Z
-SUMMARY:Hugh Howser & Friends: Christmas Spectacular
+SUMMARY:Hugh Howser & Friends: Xmas Spectacular
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  /show/hugh-howser-friends-christmas-spectacular/zanies/nashville-tennessee
@@ -683,6 +672,17 @@ DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:1900299081-2026-12-29T19-00-00@zanies-sync
+DTSTAMP:20261230T010000Z
+DTSTART:20261230T010000Z
+DTEND:20261230T023000Z
+SUMMARY:Zanies Comedy Allstars: Holiday Showcase
+LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
+ /show/zanies-comedy-allstars-holiday-showcase/zanies/nashville-tennessee/\
+ nEnd time is an estimate. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:1900137005-2026-12-30T19-00-00@zanies-sync
 DTSTAMP:20261231T010000Z
 DTSTART:20261231T010000Z
@@ -815,6 +815,17 @@ DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
   Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:2115299090-2027-01-08T21-15-00@zanies-sync
+DTSTAMP:20270109T031500Z
+DTSTART:20270109T031500Z
+DTEND:20270109T044500Z
+SUMMARY:Ron Funches
+LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
+ /show/ron-funches/zanies/nashville-tennessee/\nEnd time is an estimate. Ch
+ eck door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:1600137738-2027-01-09T16-00-00@zanies-sync
 DTSTAMP:20270109T220000Z
 DTSTART:20270109T220000Z
@@ -835,6 +846,17 @@ LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  /show/bruce-bruce-23/zanies/nashville-tennessee/\nEnd time is an estimate.
   Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:2115299092-2027-01-09T21-15-00@zanies-sync
+DTSTAMP:20270110T031500Z
+DTSTART:20270110T031500Z
+DTEND:20270110T044500Z
+SUMMARY:Ron Funches
+LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
+ /show/ron-funches-2/zanies/nashville-tennessee/\nEnd time is an estimate. 
+ Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1700137740-2027-01-10T17-00-00@zanies-sync
@@ -1847,6 +1869,17 @@ LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  /show/new-material-monday-221/zanies/nashville-tennessee/\nEnd time is an 
  estimate. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900299012-2027-03-31T19-00-00@zanies-sync
+DTSTAMP:20270401T000000Z
+DTSTART:20270401T000000Z
+DTEND:20270401T013000Z
+SUMMARY:Andrew Stanley
+LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
+ /show/andrew-stanley-3/zanies/nashville-tennessee/\nEnd time is an estimat
+ e. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900137963-2027-04-02T19-00-00@zanies-sync

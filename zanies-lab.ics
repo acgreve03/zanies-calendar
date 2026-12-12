@@ -7,16 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900136479-2026-11-10T19-00-00@zanies-sync
-DTSTAMP:20261111T010000Z
-DTSTART:20261111T010000Z
-DTEND:20261111T023000Z
-SUMMARY:Comedy Ramble (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900136394-2026-11-11T19-00-00@zanies-sync
 DTSTAMP:20261112T010000Z
 DTSTART:20261112T010000Z
@@ -525,8 +515,7 @@ DTEND:20261211T023000Z
 SUMMARY:Timmy No Brakes (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/timmy-no-brakes-5/the-lab/\nEnd time is an estimate. Check door tim
- es on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136962-2026-12-11T19-00-00@zanies-sync
@@ -1387,6 +1376,17 @@ DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  s on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:1900299068-2027-02-05T19-00-00@zanies-sync
+DTSTAMP:20270206T010000Z
+DTSTART:20270206T010000Z
+DTEND:20270206T023000Z
+SUMMARY:Dave Landau (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/dave-landau-4/the-lab/\nEnd time is an estimate. Check door times o
+ n the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:2115138279-2027-02-05T21-15-00@zanies-sync
 DTSTAMP:20270206T031500Z
 DTSTART:20270206T031500Z
@@ -1396,6 +1396,17 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/zanies-comedy-allstars-200/the-lab/\nEnd time is an estimate. Check
   door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1830299070-2027-02-06T18-30-00@zanies-sync
+DTSTAMP:20270207T003000Z
+DTSTART:20270207T003000Z
+DTEND:20270207T020000Z
+SUMMARY:Dave Landau (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/dave-landau-5/the-lab/\nEnd time is an estimate. Check door times o
+ n the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:2045138280-2027-02-06T20-45-00@zanies-sync
@@ -1589,7 +1600,7 @@ UID:1900297465-2027-02-21T19-00-00@zanies-sync
 DTSTAMP:20270222T010000Z
 DTSTART:20270222T010000Z
 DTEND:20270222T023000Z
-SUMMARY:Nateland Presents: The Showcase Season 6 (The Lab)
+SUMMARY:Nateland Presents: Showcase Seas. 6 (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/nateland-presents-the-showcase-season-6/the-lab/\nEnd time is an es
@@ -1600,7 +1611,7 @@ UID:1900297467-2027-02-22T19-00-00@zanies-sync
 DTSTAMP:20270223T010000Z
 DTSTART:20270223T010000Z
 DTEND:20270223T023000Z
-SUMMARY:Nateland Presents: The Showcase Season 6 (The Lab)
+SUMMARY:Nateland Presents: Showcase Seas. 6 (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/nateland-presents-the-showcase-season-6-2/the-lab/\nEnd time is an 
@@ -1611,7 +1622,7 @@ UID:1900297469-2027-02-23T19-00-00@zanies-sync
 DTSTAMP:20270224T010000Z
 DTSTART:20270224T010000Z
 DTEND:20270224T023000Z
-SUMMARY:Nateland Presents: The Showcase Season 6 (The Lab)
+SUMMARY:Nateland Presents: Showcase Seas. 6 (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/nateland-presents-the-showcase-season-6-3/the-lab/\nEnd time is an 
@@ -1985,11 +1996,11 @@ UID:1900297377-2027-03-23T19-00-00@zanies-sync
 DTSTAMP:20270324T000000Z
 DTSTART:20270324T000000Z
 DTEND:20270324T013000Z
-SUMMARY:Show ‘N Tell with Kyler Finney (The Lab)
+SUMMARY:Kyler Finney & Friends (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/show-n-tell-with-kyler-finney-10/the-lab/\nEnd time is an estimate.
-  Check door times on the Zanies site.
+ m/show/kyler-finney-friends/the-lab/\nEnd time is an estimate. Check door 
+ times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900264049-2027-03-24T19-00-00@zanies-sync
@@ -2223,6 +2234,28 @@ DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  te. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:1900299082-2027-04-08T19-00-00@zanies-sync
+DTSTAMP:20270409T000000Z
+DTSTART:20270409T000000Z
+DTEND:20270409T013000Z
+SUMMARY:Libbie Higgins (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/libbie-higgins/the-lab/\nEnd time is an estimate. Check door times 
+ on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:2245299073-2027-04-10T22-45-00@zanies-sync
+DTSTAMP:20270411T034500Z
+DTSTART:20270411T034500Z
+DTEND:20270411T051500Z
+SUMMARY:Dark & Dirty Showcase (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/dark-dirty-showcase-165/the-lab/\nEnd time is an estimate. Check do
+ or times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:1900138226-2027-04-12T19-00-00@zanies-sync
 DTSTAMP:20270413T000000Z
 DTSTART:20270413T000000Z
@@ -2232,6 +2265,28 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/nateland-live-good-clean-funny-118/the-lab/\nEnd time is an estimat
  e. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1830299071-2027-04-13T18-30-00@zanies-sync
+DTSTAMP:20270413T233000Z
+DTSTART:20270413T233000Z
+DTEND:20270414T010000Z
+SUMMARY:Cooked Live! With Zac Townsend (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/cooked-live-with-zac-townsend/the-lab/\nEnd time is an estimate. Ch
+ eck door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1830299075-2027-04-14T18-30-00@zanies-sync
+DTSTAMP:20270414T233000Z
+DTSTART:20270414T233000Z
+DTEND:20270415T010000Z
+SUMMARY:Comedy Ramble (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/comedy-ramble-26/the-lab/\nEnd time is an estimate. Check door time
+ s on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1830138228-2027-04-17T18-30-00@zanies-sync
@@ -2254,6 +2309,17 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/zanies-showcase-for-the-tonight-show-6/the-lab/\nEnd time is an est
  imate. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:2245299077-2027-04-17T22-45-00@zanies-sync
+DTSTAMP:20270418T034500Z
+DTSTART:20270418T034500Z
+DTEND:20270418T051500Z
+SUMMARY:Dark & Dirty Showcase (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/dark-dirty-showcase-166/the-lab/\nEnd time is an estimate. Check do
+ or times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1500138232-2027-04-18T15-00-00@zanies-sync
