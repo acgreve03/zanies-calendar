@@ -7,16 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900136394-2026-11-11T19-00-00@zanies-sync
-DTSTAMP:20261112T010000Z
-DTSTART:20261112T010000Z
-DTEND:20261112T023000Z
-SUMMARY:Steve Furey (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900136482-2026-11-12T19-00-00@zanies-sync
 DTSTAMP:20261113T010000Z
 DTSTART:20261113T010000Z
@@ -525,8 +515,7 @@ DTEND:20261212T023000Z
 SUMMARY:Timmy No Brakes (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/timmy-no-brakes-6/the-lab/\nEnd time is an estimate. Check door tim
- es on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136962-2026-12-11T21-15-00@zanies-sync
@@ -536,8 +525,7 @@ DTEND:20261212T044500Z
 SUMMARY:Timmy No Brakes (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/timmy-no-brakes-7/the-lab/\nEnd time is an estimate. Check door tim
- es on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1200190818-2026-12-12T12-00-00@zanies-sync

@@ -7,16 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900135249-2026-11-11T19-00-00@zanies-sync
-DTSTAMP:20261112T010000Z
-DTSTART:20261112T010000Z
-DTEND:20261112T023000Z
-SUMMARY:Modi: Working It Out
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900137806-2026-11-12T19-00-00@zanies-sync
 DTSTAMP:20261113T010000Z
 DTSTART:20261113T010000Z
@@ -404,8 +394,7 @@ DTEND:20261212T023000Z
 SUMMARY:WellRED
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/wellred-22/zanies/nashville-tennessee/\nEnd time is an estimate. Che
- ck door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136738-2026-12-11T21-15-00@zanies-sync
@@ -415,8 +404,7 @@ DTEND:20261212T044500Z
 SUMMARY:WellRED
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/wellred-23/zanies/nashville-tennessee/\nEnd time is an estimate. Che
- ck door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1500137385-2026-12-12T15-00-00@zanies-sync
