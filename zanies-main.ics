@@ -7,16 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900137806-2026-11-12T19-00-00@zanies-sync
-DTSTAMP:20261113T010000Z
-DTSTART:20261113T010000Z
-DTEND:20261113T023000Z
-SUMMARY:Danae Hays
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900130198-2026-11-13T19-00-00@zanies-sync
 DTSTAMP:20261114T010000Z
 DTSTART:20261114T010000Z
@@ -414,8 +404,7 @@ DTEND:20261212T223000Z
 SUMMARY:Sarper Güven
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/sarper-g%c3%bcven-2/zanies/nashville-tennessee/\nEnd time is an esti
- mate. Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136740-2026-12-12T19-00-00@zanies-sync
@@ -425,8 +414,7 @@ DTEND:20261213T023000Z
 SUMMARY:WellRED
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/wellred-24/zanies/nashville-tennessee/\nEnd time is an estimate. Che
- ck door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136740-2026-12-12T21-15-00@zanies-sync
@@ -436,8 +424,7 @@ DTEND:20261213T044500Z
 SUMMARY:WellRED
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/wellred-25/zanies/nashville-tennessee/\nEnd time is an estimate. Che
- ck door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1800134738-2026-12-13T18-00-00@zanies-sync

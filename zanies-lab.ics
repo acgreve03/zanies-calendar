@@ -7,26 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900136482-2026-11-12T19-00-00@zanies-sync
-DTSTAMP:20261113T010000Z
-DTSTART:20261113T010000Z
-DTEND:20261113T023000Z
-SUMMARY:Laura Peek (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:2115136587-2026-11-12T21-15-00@zanies-sync
-DTSTAMP:20261113T031500Z
-DTSTART:20261113T031500Z
-DTEND:20261113T044500Z
-SUMMARY:Jermaine “FunnyMaine” Johnson (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900136487-2026-11-13T19-00-00@zanies-sync
 DTSTAMP:20261114T010000Z
 DTSTART:20261114T010000Z
@@ -535,8 +515,7 @@ DTEND:20261212T193000Z
 SUMMARY:Dolly Hard Candy Christmas Drag Brunch (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/dolly-hard-candy-christmas-drag-brunch/the-lab/\nEnd time is an est
- imate. Check door times on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1830136964-2026-12-12T18-30-00@zanies-sync
@@ -546,8 +525,7 @@ DTEND:20261213T020000Z
 SUMMARY:Timmy No Brakes (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/timmy-no-brakes-8/the-lab/\nEnd time is an estimate. Check door tim
- es on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1830136964-2026-12-12T20-45-00@zanies-sync
@@ -557,8 +535,7 @@ DTEND:20261213T041500Z
 SUMMARY:Timmy No Brakes (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/timmy-no-brakes-9/the-lab/\nEnd time is an estimate. Check door tim
- es on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:2245136863-2026-12-12T22-45-00@zanies-sync
@@ -568,8 +545,7 @@ DTEND:20261213T061500Z
 SUMMARY:Dark & Dirty Showcase (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/dark-dirty-showcase-145/the-lab/\nEnd time is an estimate. Check do
- or times on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1400214224-2026-12-13T14-00-00@zanies-sync
@@ -579,8 +555,7 @@ DTEND:20261213T213000Z
 SUMMARY:Book Club Trivia: Threshing Day by Rebecca Yarros (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/book-club-trivia-threshing-day-by-rebecca-yarros/the-lab/\nEnd time
-  is an estimate. Check door times on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1830137762-2026-12-13T18-30-00@zanies-sync
