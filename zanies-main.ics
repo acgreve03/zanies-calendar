@@ -7,46 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900130198-2026-11-13T19-00-00@zanies-sync
-DTSTAMP:20261114T010000Z
-DTSTART:20261114T010000Z
-DTEND:20261114T023000Z
-SUMMARY:Shuler King
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1900130198-2026-11-13T21-15-00@zanies-sync
-DTSTAMP:20261114T031500Z
-DTSTART:20261114T031500Z
-DTEND:20261114T044500Z
-SUMMARY:Shuler King
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1900130206-2026-11-14T19-00-00@zanies-sync
-DTSTAMP:20261115T010000Z
-DTSTART:20261115T010000Z
-DTEND:20261115T023000Z
-SUMMARY:Shuler King
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1900130206-2026-11-14T21-15-00@zanies-sync
-DTSTAMP:20261115T031500Z
-DTSTART:20261115T031500Z
-DTEND:20261115T044500Z
-SUMMARY:Shuler King
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1800136552-2026-11-15T18-00-00@zanies-sync
 DTSTAMP:20261116T000000Z
 DTSTART:20261116T000000Z
@@ -434,8 +394,7 @@ DTEND:20261214T013000Z
 SUMMARY:Tyler Fischer
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/tyler-fischer-6/zanies/nashville-tennessee/\nEnd time is an estimate
- . Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1800134738-2026-12-13T20-30-00@zanies-sync
@@ -445,8 +404,7 @@ DTEND:20261214T040000Z
 SUMMARY:Tyler Fischer
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/tyler-fischer-7/zanies/nashville-tennessee/\nEnd time is an estimate
- . Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136846-2026-12-14T19-00-00@zanies-sync
@@ -456,8 +414,7 @@ DTEND:20261215T023000Z
 SUMMARY:New Material Monday
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/new-material-monday-205/zanies/nashville-tennessee/\nEnd time is an 
- estimate. Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900137017-2026-12-15T19-00-00@zanies-sync
@@ -545,6 +502,17 @@ SUMMARY:Lavell Crawford
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  /show/lavell-crawford-39/zanies/nashville-tennessee/\nEnd time is an estim
+ ate. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1700137070-2026-12-20T19-30-00@zanies-sync
+DTSTAMP:20261221T013000Z
+DTSTART:20261221T013000Z
+DTEND:20261221T030000Z
+SUMMARY:Lavell Crawford
+LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
+ /show/lavell-crawford-40/zanies/nashville-tennessee/\nEnd time is an estim
  ate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT

@@ -7,76 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900136487-2026-11-13T19-00-00@zanies-sync
-DTSTAMP:20261114T010000Z
-DTSTART:20261114T010000Z
-DTEND:20261114T023000Z
-SUMMARY:Laura Peek (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:2115214252-2026-11-13T21-15-00@zanies-sync
-DTSTAMP:20261114T031500Z
-DTSTART:20261114T031500Z
-DTEND:20261114T044500Z
-SUMMARY:Zanies Comedy Allstars (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1200138090-2026-11-14T12-00-00@zanies-sync
-DTSTAMP:20261114T180000Z
-DTSTART:20261114T180000Z
-DTEND:20261114T193000Z
-SUMMARY:Rent Sing-Along Drag Brunch (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1600136500-2026-11-14T16-00-00@zanies-sync
-DTSTAMP:20261114T220000Z
-DTSTART:20261114T220000Z
-DTEND:20261114T233000Z
-SUMMARY:Perfect Timing\, For a Perfect Cause (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1830136489-2026-11-14T18-30-00@zanies-sync
-DTSTAMP:20261115T003000Z
-DTSTART:20261115T003000Z
-DTEND:20261115T020000Z
-SUMMARY:Laura Peek (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1830136489-2026-11-14T20-45-00@zanies-sync
-DTSTAMP:20261115T024500Z
-DTSTART:20261115T024500Z
-DTEND:20261115T041500Z
-SUMMARY:Laura Peek (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:2245136456-2026-11-14T22-45-00@zanies-sync
-DTSTAMP:20261115T044500Z
-DTSTART:20261115T044500Z
-DTEND:20261115T061500Z
-SUMMARY:Dark & Dirty Showcase (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1400167395-2026-11-15T14-00-00@zanies-sync
 DTSTAMP:20261115T200000Z
 DTSTART:20261115T200000Z
@@ -565,8 +495,7 @@ DTEND:20261214T020000Z
 SUMMARY:Calimar White (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/calimar-white/the-lab/\nEnd time is an estimate. Check door times o
- n the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136850-2026-12-14T19-00-00@zanies-sync
@@ -576,8 +505,7 @@ DTEND:20261215T023000Z
 SUMMARY:Nateland Live: Good\, Clean\, Funny (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/nateland-live-good-clean-funny-111/the-lab/\nEnd time is an estimat
- e. Check door times on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900214227-2026-12-15T19-00-00@zanies-sync
@@ -919,6 +847,17 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/nateland-live-good-clean-funny-114/the-lab/\nEnd time is an estimat
  e. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900299123-2027-01-05T19-00-00@zanies-sync
+DTSTAMP:20270106T010000Z
+DTSTART:20270106T010000Z
+DTEND:20270106T023000Z
+SUMMARY:Don’t Read The Comments (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/dont-read-the-comments-4/the-lab/\nEnd time is an estimate. Check d
+ oor times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900297944-2027-01-07T19-00-00@zanies-sync
@@ -2250,6 +2189,53 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/comedy-ramble-26/the-lab/\nEnd time is an estimate. Check door time
  s on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:2030299126-2027-04-14T20-30-00@zanies-sync
+DTSTAMP:20270415T013000Z
+DTSTART:20270415T013000Z
+DTEND:20270415T030000Z
+SUMMARY:Chill Towards Enlightenment: A Stoke Seminar with Chad Goes Deep (T
+ he Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/chill-towards-enlightenment-a-stoke-seminar-with-chad-goes-deep/the
+ -lab/\nEnd time is an estimate. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900299128-2027-04-15T19-00-00@zanies-sync
+DTSTAMP:20270416T000000Z
+DTSTART:20270416T000000Z
+DTEND:20270416T013000Z
+SUMMARY:JOKABILITY (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/jokability/the-lab/\nEnd time is an estimate. Check door times on t
+ he Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900299132-2027-04-16T19-00-00@zanies-sync
+DTSTAMP:20270417T000000Z
+DTSTART:20270417T000000Z
+DTEND:20270417T013000Z
+SUMMARY:Triplets Live with Grace O’Malley\, Maggie Winters\, and Molly Ke
+ arney (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/triplets-live-with-grace-omalley-maggie-winters-and-molly-kearney/t
+ he-lab/\nEnd time is an estimate. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900299132-2027-04-16T21-15-00@zanies-sync
+DTSTAMP:20270417T021500Z
+DTSTART:20270417T021500Z
+DTEND:20270417T034500Z
+SUMMARY:Triplets Live with Grace O’Malley\, Maggie Winters\, and Molly Ke
+ arney (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/triplets-live-with-grace-omalley-maggie-winters-and-molly-kearney-2
+ /the-lab/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1830138228-2027-04-17T18-30-00@zanies-sync
