@@ -7,16 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1830137061-2026-11-15T18-30-00@zanies-sync
-DTSTAMP:20261116T003000Z
-DTSTART:20261116T003000Z
-DTEND:20261116T020000Z
-SUMMARY:Justin Whitehead (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900136457-2026-11-16T19-00-00@zanies-sync
 DTSTAMP:20261117T010000Z
 DTSTART:20261117T010000Z
@@ -716,6 +706,17 @@ DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  e. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:1900299427-2026-12-29T19-00-00@zanies-sync
+DTSTAMP:20261230T010000Z
+DTSTART:20261230T010000Z
+DTEND:20261230T023000Z
+SUMMARY:Kyler Finney & Friends (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/kyler-finney-friends-2/the-lab/\nEnd time is an estimate. Check doo
+ r times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:1900137972-2026-12-30T19-00-00@zanies-sync
 DTSTAMP:20261231T010000Z
 DTSTART:20261231T010000Z
@@ -1266,6 +1267,17 @@ DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  s on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:1900299432-2027-02-03T19-00-00@zanies-sync
+DTSTAMP:20270204T010000Z
+DTSTART:20270204T010000Z
+DTEND:20270204T023000Z
+SUMMARY:Jonnie W & Friends (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/jonnie-w-friends-9/the-lab/\nEnd time is an estimate. Check door ti
+ mes on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:1900299068-2027-02-05T19-00-00@zanies-sync
 DTSTAMP:20270206T010000Z
 DTSTART:20270206T010000Z
@@ -1374,6 +1386,17 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/let-loose-at-the-lab-19/the-lab/\nEnd time is an estimate. Check do
  or times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900299430-2027-02-11T19-00-00@zanies-sync
+DTSTAMP:20270212T010000Z
+DTSTART:20270212T010000Z
+DTEND:20270212T023000Z
+SUMMARY:Hear Me Out: A Comedy Dating Show (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/hear-me-out-a-comedy-dating-show-4/the-lab/\nEnd time is an estimat
+ e. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:2115214176-2027-02-12T21-15-00@zanies-sync
@@ -1803,6 +1826,17 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/nateland-live-good-clean-funny-124/the-lab/\nEnd time is an estimat
  e. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900299434-2027-03-17T19-00-00@zanies-sync
+DTSTAMP:20270318T000000Z
+DTSTART:20270318T000000Z
+DTEND:20270318T013000Z
+SUMMARY:Jonnie W & Friends (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/jonnie-w-friends-10/the-lab/\nEnd time is an estimate. Check door t
+ imes on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900298642-2027-03-18T19-00-00@zanies-sync
@@ -2290,6 +2324,17 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/nateland-live-good-clean-funny-128/the-lab/\nEnd time is an estimat
  e. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900299436-2027-04-21T19-00-00@zanies-sync
+DTSTAMP:20270422T000000Z
+DTSTART:20270422T000000Z
+DTEND:20270422T013000Z
+SUMMARY:Jonnie W & Friends (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/jonnie-w-friends-11/the-lab/\nEnd time is an estimate. Check door t
+ imes on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:2245298580-2027-04-24T22-45-00@zanies-sync

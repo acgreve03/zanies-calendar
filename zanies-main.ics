@@ -7,26 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1800136552-2026-11-15T18-00-00@zanies-sync
-DTSTAMP:20261116T000000Z
-DTSTART:20261116T000000Z
-DTEND:20261116T013000Z
-SUMMARY:Tacarra Williams
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1800136552-2026-11-15T20-30-00@zanies-sync
-DTSTAMP:20261116T023000Z
-DTSTART:20261116T023000Z
-DTEND:20261116T040000Z
-SUMMARY:Tacarra Williams
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900136450-2026-11-16T19-00-00@zanies-sync
 DTSTAMP:20261117T010000Z
 DTSTART:20261117T010000Z
@@ -424,8 +404,7 @@ DTEND:20261216T023000Z
 SUMMARY:Dusty Slay’s Grand Ole Comedy Show
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/dusty-slays-grand-ole-comedy-show-54/zanies/nashville-tennessee/\nEn
- d time is an estimate. Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900137772-2026-12-16T19-00-00@zanies-sync
