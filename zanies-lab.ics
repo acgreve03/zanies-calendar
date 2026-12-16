@@ -7,17 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1400167395-2026-11-15T14-00-00@zanies-sync
-DTSTAMP:20261115T200000Z
-DTSTART:20261115T200000Z
-DTEND:20261115T213000Z
-SUMMARY:Book Club Trivia: The Washwoman at the River’s End by Megan Shade
-  (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1830137061-2026-11-15T18-30-00@zanies-sync
 DTSTAMP:20261116T003000Z
 DTSTART:20261116T003000Z
@@ -515,8 +504,7 @@ DTEND:20261216T023000Z
 SUMMARY:Book Club Trivia: Threshing Day by Rebecca Yarros (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/book-club-trivia-threshing-day-by-rebecca-yarros-2/the-lab/\nEnd ti
- me is an estimate. Check door times on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900137046-2026-12-16T19-00-00@zanies-sync
@@ -2129,11 +2117,11 @@ UID:1900297368-2027-04-07T19-00-00@zanies-sync
 DTSTAMP:20270408T000000Z
 DTSTART:20270408T000000Z
 DTEND:20270408T013000Z
-SUMMARY:Funjelah With Anjelah Johnson-Reyes (The Lab)
+SUMMARY:Funjelah With Anjelah Johnson-Reyes *Live Podcast Taping* (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/funjelah-with-anjelah-johnson-reyes/the-lab/\nEnd time is an estima
- te. Check door times on the Zanies site.
+ m/show/funjelah-with-anjelah-johnson-reyes-live-podcast-taping/the-lab/\nE
+ nd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900299082-2027-04-08T19-00-00@zanies-sync
