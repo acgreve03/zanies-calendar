@@ -7,16 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900136457-2026-11-16T19-00-00@zanies-sync
-DTSTAMP:20261117T010000Z
-DTSTART:20261117T010000Z
-DTEND:20261117T023000Z
-SUMMARY:Nateland Live: Good\, Clean\, Funny (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900267411-2026-11-17T19-00-00@zanies-sync
 DTSTAMP:20261118T010000Z
 DTSTART:20261118T010000Z
@@ -504,8 +494,7 @@ DTEND:20261217T023000Z
 SUMMARY:Tony Scar (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/tony-scar/the-lab/\nEnd time is an estimate. Check door times on th
- e Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:2100214193-2026-12-16T21-00-00@zanies-sync
@@ -515,8 +504,7 @@ DTEND:20261217T043000Z
 SUMMARY:Let Loose at The Lab (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/let-loose-at-the-lab-15/the-lab/\nEnd time is an estimate. Check do
- or times on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900137063-2026-12-17T19-00-00@zanies-sync
