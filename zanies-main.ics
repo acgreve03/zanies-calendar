@@ -7,16 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900136581-2026-11-17T19-00-00@zanies-sync
-DTSTAMP:20261118T010000Z
-DTSTART:20261118T010000Z
-DTEND:20261118T023000Z
-SUMMARY:Jerry Wayne Longmire
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900271929-2026-11-18T19-00-00@zanies-sync
 DTSTAMP:20261119T010000Z
 DTSTART:20261119T010000Z
@@ -414,8 +404,7 @@ DTEND:20261218T023000Z
 SUMMARY:Jay Jurden
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/jay-jurden-7/zanies/nashville-tennessee/\nEnd time is an estimate. C
- heck door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900137065-2026-12-18T19-00-00@zanies-sync
@@ -911,6 +900,17 @@ LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  /show/gareth-reynolds-4/zanies/nashville-tennessee/\nEnd time is an estima
  te. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900299471-2027-01-20T19-00-00@zanies-sync
+DTSTAMP:20270121T010000Z
+DTSTART:20270121T010000Z
+DTEND:20270121T023000Z
+SUMMARY:Carsen White aka Nurse Stankk
+LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
+ /show/carsen-white-aka-nurse-stankk/zanies/nashville-tennessee/\nEnd time 
+ is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900291339-2027-01-21T19-00-00@zanies-sync

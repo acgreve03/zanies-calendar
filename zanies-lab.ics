@@ -7,16 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900267411-2026-11-17T19-00-00@zanies-sync
-DTSTAMP:20261118T010000Z
-DTSTART:20261118T010000Z
-DTEND:20261118T023000Z
-SUMMARY:Zanies Comedy Allstars (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900190810-2026-11-18T19-00-00@zanies-sync
 DTSTAMP:20261119T010000Z
 DTSTART:20261119T010000Z
@@ -514,8 +504,7 @@ DTEND:20261218T023000Z
 SUMMARY:Jay Badlani (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/jay-badlani/the-lab/\nEnd time is an estimate. Check door times on 
- the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136093-2026-12-18T19-00-00@zanies-sync
@@ -912,6 +901,17 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/dark-dirty-showcase-151/the-lab/\nEnd time is an estimate. Check do
  or times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1830299477-2027-01-10T18-30-00@zanies-sync
+DTSTAMP:20270111T003000Z
+DTSTART:20270111T003000Z
+DTEND:20270111T020000Z
+SUMMARY:Mike Goodwin (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/mike-goodwin-3/the-lab/\nEnd time is an estimate. Check door times 
+ on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900137645-2027-01-11T19-00-00@zanies-sync
@@ -1440,6 +1440,17 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/john-crist-wednesday-night-small-group-2/the-lab/\nEnd time is an e
  stimate. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900299479-2027-02-18T19-00-00@zanies-sync
+DTSTAMP:20270219T010000Z
+DTSTART:20270219T010000Z
+DTEND:20270219T023000Z
+SUMMARY:Kelly Ryan (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/kelly-ryan/the-lab/\nEnd time is an estimate. Check door times on t
+ he Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900135300-2027-02-19T19-00-00@zanies-sync
@@ -2345,6 +2356,17 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/nateland-live-good-clean-funny-129/the-lab/\nEnd time is an estimat
  e. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900299473-2027-05-06T19-00-00@zanies-sync
+DTSTAMP:20270507T000000Z
+DTSTART:20270507T000000Z
+DTEND:20270507T013000Z
+SUMMARY:Mandal (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/mandal-2/the-lab/\nEnd time is an estimate. Check door times on the
+  Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900137912-2027-05-21T19-00-00@zanies-sync
