@@ -7,16 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900271929-2026-11-18T19-00-00@zanies-sync
-DTSTAMP:20261119T010000Z
-DTSTART:20261119T010000Z
-DTEND:20261119T023000Z
-SUMMARY:Zanies Comedy Allstars
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900132013-2026-11-19T19-00-00@zanies-sync
 DTSTAMP:20261120T010000Z
 DTSTART:20261120T010000Z
@@ -414,8 +404,7 @@ DTEND:20261219T023000Z
 SUMMARY:Lavell Crawford
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/lavell-crawford-35/zanies/nashville-tennessee/\nEnd time is an estim
- ate. Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900137065-2026-12-18T21-15-00@zanies-sync
@@ -425,8 +414,7 @@ DTEND:20261219T044500Z
 SUMMARY:Lavell Crawford
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/lavell-crawford-36/zanies/nashville-tennessee/\nEnd time is an estim
- ate. Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900137068-2026-12-19T19-00-00@zanies-sync
@@ -818,11 +806,11 @@ UID:1900168079-2027-01-14T19-00-00@zanies-sync
 DTSTAMP:20270115T010000Z
 DTSTART:20270115T010000Z
 DTEND:20270115T023000Z
-SUMMARY:Fiona Cauley & Friends
+SUMMARY:Fiona Cauley
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/fiona-cauley-friends-3/zanies/nashville-tennessee/\nEnd time is an e
- stimate. Check door times on the Zanies site.
+ /show/fiona-cauley-5/zanies/nashville-tennessee/\nEnd time is an estimate.
+  Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900172489-2027-01-15T19-00-00@zanies-sync
