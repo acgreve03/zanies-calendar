@@ -7,16 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900136558-2026-11-19T19-00-00@zanies-sync
-DTSTAMP:20261120T010000Z
-DTSTART:20261120T010000Z
-DTEND:20261120T023000Z
-SUMMARY:Chris Munch (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900137758-2026-11-20T19-00-00@zanies-sync
 DTSTAMP:20261121T010000Z
 DTSTART:20261121T010000Z
@@ -514,8 +504,7 @@ DTEND:20261219T193000Z
 SUMMARY:Grinch Drag Brunch (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/grinch-drag-brunch-3/the-lab/\nEnd time is an estimate. Check door 
- times on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1830136095-2026-12-19T18-30-00@zanies-sync
@@ -525,8 +514,7 @@ DTEND:20261220T020000Z
 SUMMARY:Alex Falcone (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/alex-falcone-2/the-lab/\nEnd time is an estimate. Check door times 
- on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:2045137084-2026-12-19T20-45-00@zanies-sync
@@ -536,8 +524,7 @@ DTEND:20261220T041500Z
 SUMMARY:Billy Wayne Davis (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/billy-wayne-davis-6/the-lab/\nEnd time is an estimate. Check door t
- imes on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:2245136864-2026-12-19T22-45-00@zanies-sync
@@ -547,8 +534,7 @@ DTEND:20261220T061500Z
 SUMMARY:Dark & Dirty Showcase (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/dark-dirty-showcase-146/the-lab/\nEnd time is an estimate. Check do
- or times on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1600297478-2026-12-20T16-00-00@zanies-sync

@@ -7,16 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900132013-2026-11-19T19-00-00@zanies-sync
-DTSTAMP:20261120T010000Z
-DTSTART:20261120T010000Z
-DTEND:20261120T023000Z
-SUMMARY:Josh Wolf: Touring Hard
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900136052-2026-11-20T19-00-00@zanies-sync
 DTSTAMP:20261121T010000Z
 DTSTART:20261121T010000Z
@@ -424,8 +414,7 @@ DTEND:20261220T023000Z
 SUMMARY:Lavell Crawford
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/lavell-crawford-37/zanies/nashville-tennessee/\nEnd time is an estim
- ate. Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900137068-2026-12-19T21-15-00@zanies-sync
@@ -435,8 +424,7 @@ DTEND:20261220T044500Z
 SUMMARY:Lavell Crawford
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/lavell-crawford-38/zanies/nashville-tennessee/\nEnd time is an estim
- ate. Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1700137070-2026-12-20T17-00-00@zanies-sync
