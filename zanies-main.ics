@@ -7,26 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900136052-2026-11-20T19-00-00@zanies-sync
-DTSTAMP:20261121T010000Z
-DTSTART:20261121T010000Z
-DTEND:20261121T023000Z
-SUMMARY:JB Smoove
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1900136052-2026-11-20T21-15-00@zanies-sync
-DTSTAMP:20261121T031500Z
-DTSTART:20261121T031500Z
-DTEND:20261121T044500Z
-SUMMARY:JB Smoove
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900136055-2026-11-21T19-00-00@zanies-sync
 DTSTAMP:20261122T010000Z
 DTSTART:20261122T010000Z
@@ -434,8 +414,7 @@ DTEND:20261221T003000Z
 SUMMARY:Lavell Crawford
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/lavell-crawford-39/zanies/nashville-tennessee/\nEnd time is an estim
- ate. Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1700137070-2026-12-20T19-30-00@zanies-sync
@@ -445,8 +424,7 @@ DTEND:20261221T030000Z
 SUMMARY:Lavell Crawford
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/lavell-crawford-40/zanies/nashville-tennessee/\nEnd time is an estim
- ate. Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136847-2026-12-21T19-00-00@zanies-sync
@@ -988,15 +966,15 @@ DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  heck door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
-UID:1900137410-2027-01-28T19-00-00@zanies-sync
+UID:1900299517-2027-01-28T19-00-00@zanies-sync
 DTSTAMP:20270129T010000Z
 DTSTART:20270129T010000Z
 DTEND:20270129T023000Z
-SUMMARY:Chris Distefano
+SUMMARY:Kev Adams
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/chris-distefano/zanies/nashville-tennessee/\nEnd time is an estimate
- . Check door times on the Zanies site.
+ /show/kev-adams-2/zanies/nashville-tennessee/\nEnd time is an estimate. Ch
+ eck door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900137412-2027-01-29T19-00-00@zanies-sync

@@ -7,26 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900137758-2026-11-20T19-00-00@zanies-sync
-DTSTAMP:20261121T010000Z
-DTSTART:20261121T010000Z
-DTEND:20261121T023000Z
-SUMMARY:Julian Cross (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:2115136592-2026-11-20T21-15-00@zanies-sync
-DTSTAMP:20261121T031500Z
-DTSTART:20261121T031500Z
-DTEND:20261121T044500Z
-SUMMARY:Roast Battle League: Nashville (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1830137760-2026-11-21T18-30-00@zanies-sync
 DTSTAMP:20261122T003000Z
 DTSTART:20261122T003000Z
@@ -544,8 +524,7 @@ DTEND:20261220T233000Z
 SUMMARY:John Delony & Stephen Bargatze (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/john-delony-stephen-bargatze/the-lab/\nEnd time is an estimate. Che
- ck door times on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1600297478-2026-12-20T19-00-00@zanies-sync
@@ -555,8 +534,7 @@ DTEND:20261221T023000Z
 SUMMARY:John Delony & Stephen Bargatze (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/john-delony-stephen-bargatze-2/the-lab/\nEnd time is an estimate. C
- heck door times on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136851-2026-12-21T19-00-00@zanies-sync
@@ -1681,6 +1659,17 @@ DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  or times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
+UID:1830299508-2027-03-07T18-30-00@zanies-sync
+DTSTAMP:20270308T003000Z
+DTSTART:20270308T003000Z
+DTEND:20270308T020000Z
+SUMMARY:Gabe Gibbs (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/gabe-gibbs-2/the-lab/\nEnd time is an estimate. Check door times on
+  the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
 UID:1900193053-2027-03-08T19-00-00@zanies-sync
 DTSTAMP:20270309T010000Z
 DTSTART:20270309T010000Z
@@ -1690,6 +1679,17 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/nateland-live-good-clean-funny-123/the-lab/\nEnd time is an estimat
  e. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900299514-2027-03-10T19-00-00@zanies-sync
+DTSTAMP:20270311T010000Z
+DTSTART:20270311T010000Z
+DTEND:20270311T023000Z
+SUMMARY:Eve Ellenbogen (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/eve-ellenbogen/the-lab/\nEnd time is an estimate. Check door times 
+ on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:2100214199-2027-03-10T21-00-00@zanies-sync
@@ -1789,6 +1789,17 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/nateland-live-good-clean-funny-124/the-lab/\nEnd time is an estimat
  e. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900299510-2027-03-16T19-00-00@zanies-sync
+DTSTAMP:20270317T000000Z
+DTSTART:20270317T000000Z
+DTEND:20270317T013000Z
+SUMMARY:Oddity Improv (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/oddity-improv/the-lab/\nEnd time is an estimate. Check door times o
+ n the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900299434-2027-03-17T19-00-00@zanies-sync
@@ -2287,6 +2298,17 @@ LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
  m/show/nateland-live-good-clean-funny-128/the-lab/\nEnd time is an estimat
  e. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900299509-2027-04-20T19-00-00@zanies-sync
+DTSTAMP:20270421T000000Z
+DTSTART:20270421T000000Z
+DTEND:20270421T013000Z
+SUMMARY:Drink N’ Debate (The Lab)
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
+ m/show/drink-n-debate-8/the-lab/\nEnd time is an estimate. Check door time
+ s on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900299436-2027-04-21T19-00-00@zanies-sync
