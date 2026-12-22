@@ -7,26 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900136055-2026-11-21T19-00-00@zanies-sync
-DTSTAMP:20261122T010000Z
-DTSTART:20261122T010000Z
-DTEND:20261122T023000Z
-SUMMARY:JB Smoove
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:1900136055-2026-11-21T21-15-00@zanies-sync
-DTSTAMP:20261122T031500Z
-DTSTART:20261122T031500Z
-DTEND:20261122T044500Z
-SUMMARY:JB Smoove
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1800265202-2026-11-22T18-00-00@zanies-sync
 DTSTAMP:20261123T000000Z
 DTSTART:20261123T000000Z
@@ -434,8 +414,7 @@ DTEND:20261222T023000Z
 SUMMARY:New Material Monday
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/new-material-monday-206/zanies/nashville-tennessee/\nEnd time is an 
- estimate. Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900272644-2026-12-22T19-00-00@zanies-sync
@@ -1976,6 +1955,17 @@ LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
  /show/new-material-monday-223/zanies/nashville-tennessee/\nEnd time is an 
  estimate. Check door times on the Zanies site.
+END:VEVENT
+BEGIN:VEVENT
+UID:1900299527-2027-04-22T19-00-00@zanies-sync
+DTSTAMP:20270423T000000Z
+DTSTART:20270423T000000Z
+DTEND:20270423T013000Z
+SUMMARY:Don McMillan
+LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
+ /show/don-mcmillan-4/zanies/nashville-tennessee/\nEnd time is an estimate.
+  Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:2115138165-2027-04-23T21-15-00@zanies-sync
