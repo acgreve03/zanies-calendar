@@ -7,16 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1830137870-2026-11-22T18-30-00@zanies-sync
-DTSTAMP:20261123T003000Z
-DTSTART:20261123T003000Z
-DTEND:20261123T020000Z
-SUMMARY:Fall Follies (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900136459-2026-11-23T19-00-00@zanies-sync
 DTSTAMP:20261124T010000Z
 DTSTART:20261124T010000Z
@@ -524,8 +514,7 @@ DTEND:20261223T023000Z
 SUMMARY:Darius Bradford Is Coming to Work (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/darius-bradford-is-coming-to-work-2/the-lab/\nEnd time is an estima
- te. Check door times on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1200190822-2026-12-26T12-00-00@zanies-sync
