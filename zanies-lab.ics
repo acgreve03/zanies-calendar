@@ -7,16 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900136459-2026-11-23T19-00-00@zanies-sync
-DTSTAMP:20261124T010000Z
-DTSTART:20261124T010000Z
-DTEND:20261124T023000Z
-SUMMARY:Nateland Live: Good\, Clean\, Funny (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900137872-2026-11-24T19-00-00@zanies-sync
 DTSTAMP:20261125T010000Z
 DTSTART:20261125T010000Z
