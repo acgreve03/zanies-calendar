@@ -7,16 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:0000155524-2026-11-26T00-00-00@zanies-sync
-DTSTAMP:20261126T060000Z
-DTSTART:20261126T060000Z
-DTEND:20261126T073000Z
-SUMMARY:Closed for Thanksgiving!
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1800140400-2026-11-27T18-00-00@zanies-sync
 DTSTAMP:20261128T000000Z
 DTSTART:20261128T000000Z
@@ -424,8 +414,7 @@ DTEND:20261227T013000Z
 SUMMARY:Aaron Weber & Brian Bates
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/aaron-weber-brian-bates/zanies/nashville-tennessee/\nEnd time is an 
- estimate. Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1800283227-2026-12-26T20-30-00@zanies-sync
@@ -435,8 +424,7 @@ DTEND:20261227T040000Z
 SUMMARY:Aaron Weber & Brian Bates
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/aaron-weber-brian-bates-2/zanies/nashville-tennessee/\nEnd time is a
- n estimate. Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1800283230-2026-12-27T18-00-00@zanies-sync
