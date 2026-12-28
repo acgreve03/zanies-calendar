@@ -7,26 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1800140400-2026-11-27T18-00-00@zanies-sync
-DTSTAMP:20261128T000000Z
-DTSTART:20261128T000000Z
-DTEND:20261128T013000Z
-SUMMARY:Guy Torry
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:2030155519-2026-11-27T20-30-00@zanies-sync
-DTSTAMP:20261128T023000Z
-DTSTART:20261128T023000Z
-DTEND:20261128T040000Z
-SUMMARY:COOKED: LIVE!
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1800140750-2026-11-28T18-00-00@zanies-sync
 DTSTAMP:20261129T000000Z
 DTSTART:20261129T000000Z
@@ -434,8 +414,7 @@ DTEND:20261228T013000Z
 SUMMARY:Aaron Weber & Brian Bates
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/aaron-weber-brian-bates-3/zanies/nashville-tennessee/\nEnd time is a
- n estimate. Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136848-2026-12-28T19-00-00@zanies-sync
