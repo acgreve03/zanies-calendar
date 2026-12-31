@@ -7,16 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900136452-2026-11-30T19-00-00@zanies-sync
-DTSTAMP:20261201T010000Z
-DTSTART:20261201T010000Z
-DTEND:20261201T023000Z
-SUMMARY:New Material Monday
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900137623-2026-12-01T19-00-00@zanies-sync
 DTSTAMP:20261202T010000Z
 DTSTART:20261202T010000Z
@@ -414,8 +404,7 @@ DTEND:20261231T023000Z
 SUMMARY:Ellen Skrmetti
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/ellen-skrmetti-4/zanies/nashville-tennessee/\nEnd time is an estimat
- e. Check door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1930136176-2026-12-31T19-30-00@zanies-sync
