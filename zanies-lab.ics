@@ -7,16 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900136805-2026-12-01T19-00-00@zanies-sync
-DTSTAMP:20261202T010000Z
-DTSTART:20261202T010000Z
-DTEND:20261202T023000Z
-SUMMARY:Don’t Read The Comments (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900297383-2026-12-02T19-00-00@zanies-sync
 DTSTAMP:20261203T010000Z
 DTSTART:20261203T010000Z
@@ -504,8 +494,7 @@ DTEND:20270101T030000Z
 SUMMARY:Peyton Ruddy (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/peyton-ruddy-2/the-lab/\nEnd time is an estimate. Check door times 
- on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1930137480-2026-12-31T22-30-00@zanies-sync
@@ -515,8 +504,7 @@ DTEND:20270101T060000Z
 SUMMARY:Peyton Ruddy (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/peyton-ruddy-3/the-lab/\nEnd time is an estimate. Check door times 
- on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900137483-2027-01-01T19-00-00@zanies-sync
