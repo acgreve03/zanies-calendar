@@ -7,26 +7,6 @@ X-WR-CALNAME:The Lab at Zanies
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900297383-2026-12-02T19-00-00@zanies-sync
-DTSTAMP:20261203T010000Z
-DTSTART:20261203T010000Z
-DTEND:20261203T023000Z
-SUMMARY:Nate Bargatze: New Material For Charity (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
-UID:2100214192-2026-12-02T21-00-00@zanies-sync
-DTSTAMP:20261203T030000Z
-DTSTART:20261203T030000Z
-DTEND:20261203T043000Z
-SUMMARY:Let Loose at The Lab (The Lab)
-LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900135151-2026-12-03T19-00-00@zanies-sync
 DTSTAMP:20261204T010000Z
 DTSTART:20261204T010000Z
@@ -514,8 +494,7 @@ DTEND:20270102T023000Z
 SUMMARY:Peyton Ruddy (The Lab)
 LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: The Lab\nTickets and details: https://nashville.zanies.co
- m/show/peyton-ruddy-4/the-lab/\nEnd time is an estimate. Check door times 
- on the Zanies site.
+ m/events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1200298504-2027-01-02T12-00-00@zanies-sync

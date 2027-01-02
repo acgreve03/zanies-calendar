@@ -7,16 +7,6 @@ X-WR-CALNAME:Zanies Main Room
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:1900137756-2026-12-02T19-00-00@zanies-sync
-DTSTAMP:20261203T010000Z
-DTSTART:20261203T010000Z
-DTEND:20261203T023000Z
-SUMMARY:Kev Adams
-LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
-DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /events/\nEnd time is an estimate. Check door times on the Zanies site.
-END:VEVENT
-BEGIN:VEVENT
 UID:1900136239-2026-12-03T19-00-00@zanies-sync
 DTSTAMP:20261204T010000Z
 DTSTART:20261204T010000Z
@@ -424,8 +414,7 @@ DTEND:20270102T023000Z
 SUMMARY:Jeff Dye
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/jeff-dye-7/zanies/nashville-tennessee/\nEnd time is an estimate. Che
- ck door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136179-2027-01-01T21-15-00@zanies-sync
@@ -435,8 +424,7 @@ DTEND:20270102T044500Z
 SUMMARY:Jeff Dye
 LOCATION:Zanies\, 2025 8th Ave S\, Nashville\, TN 37204
 DESCRIPTION:Room: Zanies\nTickets and details: https://nashville.zanies.com
- /show/jeff-dye-8/zanies/nashville-tennessee/\nEnd time is an estimate. Che
- ck door times on the Zanies site.
+ /events/\nEnd time is an estimate. Check door times on the Zanies site.
 END:VEVENT
 BEGIN:VEVENT
 UID:1900136181-2027-01-02T19-00-00@zanies-sync
